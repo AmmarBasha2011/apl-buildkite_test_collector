@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة buildkite_test_collector للغة APL
 
 مكتبة buildkite_test_collector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `buildkite_test_collector`.
